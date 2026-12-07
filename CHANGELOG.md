@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.5
+
+- Upgrade Selenium from 4.53.0 to 4.54.0 (#114).
+- Refresh the gateway base digest and apply Alpine security updates at build time (#115). The gateway continues to run as an unprivileged user.
+- Pin matching API, proxy and gateway Compose images to v1.7.5, and refresh client assets and the API reference.
+- No configuration or data migrations are required.
+
 ## 1.7.4
 
 - Move the gateway to the maintained `nginx/nginx-unprivileged` image, pinned to NGINX 1.30.8 and its image digest. Update Brotli to 1.2.1-r0, libxslt to 1.1.43-r4 and curl/libcurl to 8.23.0-r0, addressing the gateway findings reported by Coolify.
