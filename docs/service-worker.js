@@ -1,12 +1,12 @@
 // service-worker.js
 
-const CACHE_NAME = "selenium-screenshots-v10";
+const CACHE_NAME = "selenium-screenshots-v11";
 const urlsToCache = [
   "./",
-  "style.css?v=1.7.5",
-  "client.js?v=1.7.5",
+  "style.css?v=1.7.6",
+  "client.js?v=1.7.6",
   "mark.svg",
-  "manifest.json?v=1.7.5",
+  "manifest.json?v=1.7.6",
 ];
 
 self.addEventListener("install", function (event) {
