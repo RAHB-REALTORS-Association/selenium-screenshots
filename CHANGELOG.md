@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.6
+
+- Update Selenium from 4.54.0 to 4.55.0.
+- Pin the API, proxy and gateway Compose images to v1.7.6.
+
 ## 1.7.5
 
 - Upgrade Selenium from 4.53.0 to 4.54.0 (#114).
