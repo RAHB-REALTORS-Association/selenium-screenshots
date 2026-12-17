@@ -1,24 +1,17 @@
 ## Summary
-Describe the changes made in this PR.
 
-## Description
-Provide a detailed description of the changes. Include the context and reasons for the changes made.
+Describe the problem and the resulting behavior. Link related issues when applicable.
 
-## Related Issue(s)
-Link to the related issue(s).
+## Verification
 
-## Motivation and Context
-Explain why these changes were necessary.
+List the checks run and their results. For UI changes, include screenshots with synthetic data.
 
-## Types of changes
-What types of changes does your code introduce? Put an `x` in all the boxes that apply:
-- [ ] Bug fix (non-breaking change which fixes an issue)
-- [ ] New feature (non-breaking change which adds functionality)
-- [ ] Breaking change (fix or feature that would cause existing functionality to change)
+## Deployment notes
 
-## Checklist:
-Go over all the following points, and put an `x` in all the boxes that apply. If you're unsure about any of these, don't hesitate to ask. We're here to help!
-- [ ] My code follows the code style of this project.
-- [ ] My change requires a change to the documentation.
-- [ ] I have updated the documentation accordingly.
-- [ ] I have read the **CONTRIBUTING** document.
+Describe any configuration, data migration, backup, or rollout steps, or write “None.”
+
+## Checklist
+
+- [ ] I followed the [contribution guide](https://github.com/RAHB-REALTORS-Association/selenium-screenshots/blob/master/.github/CONTRIBUTING.md) and ran the relevant checks.
+- [ ] Documentation reflects any behavior or configuration changes.
+- [ ] Examples, logs, and screenshots contain no secrets or personal data.

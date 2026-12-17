@@ -3,11 +3,8 @@ docs/
 .github/
 .dockerignore
 .gitignore
-CODE_OF_CONDUCT.md
-CONTRIBUTING.md
 Dockerfile
 README.md
-SECURITY.md
 .venv/
 venv/
 __pycache__/
