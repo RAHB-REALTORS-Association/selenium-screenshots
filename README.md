@@ -73,3 +73,12 @@ The merge job checks the current PR commit's CI workflow, all latest check runs,
 Checks completing trigger evaluation immediately. A half-hourly reconciliation handles late checks and transient GitHub mergeability results; **Dependabot Auto-merge → Run workflow** can also retry manually. Each run records its decision in the Actions job summary. The privileged job only executes trusted default-branch code and never installs or executes PR code.
 
 **Releases and Coolify deployment remain manual.** Auto-merge does not bump the application version, create a tag/release, or deploy. Merges made with `GITHUB_TOKEN` do not trigger ordinary push workflows; the patch release's tag-driven image pipeline remains the validation and publication path when a release is requested.
+
+
+## Contributing and security
+
+See the [contribution guide](.github/CONTRIBUTING.md), [code of conduct](.github/CODE_OF_CONDUCT.md), and [security policy](.github/SECURITY.md). Use issues for bugs and feature requests; report vulnerabilities privately.
+
+## License
+
+[MIT](LICENSE). Third-party dependencies and assets retain their own licenses.
