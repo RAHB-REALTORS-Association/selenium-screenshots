@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.7
+
+- Update urllib3 from 2.8.0 to 2.8.1 (#120), fixing three high-severity and one medium-severity issue, including proxy header disclosure through low-level redirects.
+- Pin the API, proxy and gateway Compose images to v1.7.7.
+
 ## 1.7.6
 
 - Update Selenium from 4.54.0 to 4.55.0.
